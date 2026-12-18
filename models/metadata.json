@@ -1,0 +1,12 @@
+{
+  "best_model_name": "HistGradientBoosting (Benchmark)",
+  "best_rmsle": 0.2791,
+  "best_rmse": 37.66,
+  "best_mae": 23.21,
+  "best_r2": 0.957,
+  "train_size": 8708,
+  "test_size": 2178,
+  "sklearn_version": "1.10.0",
+  "pandas_version": "3.1.0",
+  "numpy_version": "2.5.3"
+}

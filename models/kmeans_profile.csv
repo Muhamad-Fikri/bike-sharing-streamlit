@@ -1,0 +1,5 @@
+cluster,cluster_label,Jumlah_Data,Rata_Count,Median_Count,Rata_Suhu,Rata_Kelembapan,Proporsi_Hari_Kerja
+0,Permintaan Rendah (Dini Hari / Sepi),3109,60.86,29.0,18.23,70.64,1.0
+1,Permintaan Menengah (Reguler),2562,104.67,78.0,17.57,67.71,0.0
+2,Permintaan Tinggi (Aktif),2455,218.91,183.0,19.05,62.11,1.0
+3,Permintaan Puncak (Jam Sibuk / Favorit),2760,395.16,367.0,26.01,46.42,0.67

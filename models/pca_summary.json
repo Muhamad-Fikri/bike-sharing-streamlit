@@ -1,0 +1,51 @@
+{
+  "features": [
+    "temp",
+    "atemp",
+    "humidity",
+    "windspeed"
+  ],
+  "explained_variance_ratio": [
+    0.4981,
+    0.3347,
+    0.1636,
+    0.0036
+  ],
+  "cumulative_variance_ratio": [
+    0.4981,
+    0.8328,
+    0.9964,
+    1.0
+  ],
+  "n_components_95": 3,
+  "loadings": [
+    {
+      "Fitur": "temp",
+      "PC1": 0.7047,
+      "PC2": -0.0405,
+      "PC3": 0.0444,
+      "PC4": 0.707
+    },
+    {
+      "Fitur": "atemp",
+      "PC1": 0.7034,
+      "PC2": -0.0699,
+      "PC3": 0.028,
+      "PC4": -0.7068
+    },
+    {
+      "Fitur": "humidity",
+      "PC1": -0.0913,
+      "PC2": -0.6991,
+      "PC3": 0.7091,
+      "PC4": 0.0064
+    },
+    {
+      "Fitur": "windspeed",
+      "PC1": 0.0196,
+      "PC2": 0.7104,
+      "PC3": 0.7031,
+      "PC4": -0.0229
+    }
+  ]
+}

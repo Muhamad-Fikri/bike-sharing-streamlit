@@ -1,0 +1,7 @@
+Model,RMSLE,RMSE,MAE,R2
+HistGradientBoosting (Benchmark),0.2791,37.66,23.21,0.957
+Random Forest (Bab 5),0.3063,41.98,25.14,0.9466
+Random Forest + PCA (Bab 5 & Pekan 4),0.3215,45.43,27.02,0.9375
+SVR RBF (Bab 3),0.3383,58.27,35.38,0.8971
+Decision Tree (Bab 4),0.381,55.47,34.35,0.9068
+Bayesian Ridge (Bab 7),0.813,135.1,85.82,0.447
